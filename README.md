@@ -18,7 +18,8 @@ the controls to learn each one!
 
 To return to the main menu press the escape key
 
-for even more content check out the attached ZIP file titled: "Story Mode" extract the ZIP file to get a folder that contains worlds 1-7. On the main menu of the game, select play, then load world, and import the ".SMM4" file containing the world you want to play.
+for even more content check out the attached ZIP file titled: "Story Mode" extract the ZIP file to get a folder that contains worlds
+1-7. On the main menu of the game, select play, then load world, and import the ".SMM4" file containing the world you want to play.
 
 # Instructions:
 There are 2 ways to play the game.
