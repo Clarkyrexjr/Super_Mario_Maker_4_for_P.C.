@@ -9,9 +9,6 @@ Option 1: In your browser: https://github.com/Clarkyrexjr/Super-Mario-Maker-4/re
 
 Option 2: Download and install the game: https://github.com/Clarkyrexjr/Super-Mario-Maker-4/releases/tag/EXE
 
-# Notes:
-I have plans to add a way for users to upload and share their levels...
-
 # Credits:
 Coding done 99% by: "BenjaminWins11" on Scratch. (The other 1% was done by me)
 Most assets used belong to Nintendo, from: "Super Mario All-Stars" and "Super Mario Maker 2"
